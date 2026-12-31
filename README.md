@@ -94,5 +94,5 @@ An extended structural analysis application integrating computational engineerin
 
 ---
 
-*Developed as AI-assisted educational engineering projects, bridging civil engineering and modern technology.*
+*Personal engineering projects focused on computational structural analysis, numerical methods, and digital engineering solutions.*
 
