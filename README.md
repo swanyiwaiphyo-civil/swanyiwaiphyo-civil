@@ -64,3 +64,35 @@ To become a forward-thinking civil engineer who combines engineering expertise w
 ---
 
 **Bridging Civil Engineering and Modern Technology.**
+
+---
+
+## 🚀 Featured Engineering Projects
+
+### SpanLab V1 — Beam Analysis
+
+An interactive structural analysis application for beam analysis and engineering education.
+
+- Support reaction calculations
+- Shear force and bending moment diagrams
+- Beam deflection analysis
+- Python-based numerical verification
+
+🌐 [Live Demo](https://swanyiwaiphyo-civil.github.io/SpanLab/web/) | 💻 [Source Code](https://github.com/swanyiwaiphyo-civil/SpanLab)
+
+### SpanLab V2 — Truss & Beam Analysis
+
+An extended structural analysis application integrating computational engineering and numerical methods.
+
+- 2D truss analysis
+- Direct stiffness method
+- Virtual work method
+- Tension and compression visualization
+- Independent Python verification
+
+🌐 [Live Demo](https://swanyiwaiphyo-civil.github.io/SpanLab-V2/web/) | 💻 [Source Code](https://github.com/swanyiwaiphyo-civil/SpanLab-V2)
+
+---
+
+*Developed as AI-assisted educational engineering projects, bridging civil engineering and modern technology.*
+
